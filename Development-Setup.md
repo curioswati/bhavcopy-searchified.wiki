@@ -1,29 +1,3 @@
-### Setup - Configuration
-
-* Create a file in `Scraper/` called `settings.py` and add following:   
-
-      HOME_URL = https://www.bseindia.com/markets/MarketInfo/BhavCopy.aspx
-      DATA_DIR = /path/to/data/directory     # This should be the path of the location where you want to store the data, appended with the name 'data'.
-      REQUEST_HEADERS = {
-        'User-Agent': '<Your User Agent>',
-        'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8',
-        'Accept-Language': 'en-US,en;q=0.5',
-        'Referer': 'https://www.bseindia.com/markets/MarketInfo/BhavCopy.aspx',
-        'Connection': 'keep-alive',
-        'Upgrade-Insecure-Requests': '1',
-        'Cache-Control': 'max-age=0',
-        'TE': 'Trailers',
-      }
-
-* Create a file `.env` in the current directory i.e. repository root and add following    
-
-      AIRFLOW_HOME=airflow
-      AIRFLOW_ADMIN=<username-for-airflow-admin>
-      AIRFLOW_ADMIN_FNAME=<Firstname for airflow admin>
-      AIRFLOW_ADMIN_LNAME=<Lastname for airflow admin>
-      AIRFLOW_ADMIN_EMAIL=<admin email for airflow>
-      SCRAPER_DATA_DIR=/path/to/data   # same as set in scraper/settings.py
-
 * initialize `airflow`     
 
       . scheduler/init_airflow.sh
