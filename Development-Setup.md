@@ -55,6 +55,7 @@
 * Start Django    
 
       cd bhavcopy_api
+      python manage.py migrate
       python manage.py runserver
 
 The App should be live on `localhost: 8000`.
