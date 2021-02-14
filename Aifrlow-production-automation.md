@@ -50,3 +50,7 @@
       
       systemctl start airflow-webserver.service
       systemctl start airflow-scheduler.service
+
+* Now run the script        
+
+      . scheduler/init_airflow.sh
