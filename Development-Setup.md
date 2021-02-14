@@ -13,9 +13,13 @@
       
 ### Setup - Development Run
 
+* Start redis via init
+
+      sudo update-rc.d redis_6379 defaults
+      sudo /etc/init.d/redis_6379 start
+
 * To locally scrape and store the data    
 
-      redis-server
       cd scraper
       python downloader.py dd mm yyyy
       python extractor.py dd mm yyyy
