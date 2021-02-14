@@ -5,6 +5,7 @@
 * It should create a directory named `airflow` in the current directory, inside that is `airflow.cfg`, open it and edit the following variable
 
       dags_folder = /path/to/scheduler/tasks
+      load_examples = False
 
 * If you do not want to manage the crawling with `airflow` then create the following directories in the path set in `scraper/settings.py`     
 
